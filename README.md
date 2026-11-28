@@ -1,20 +1,18 @@
-## Focus Mode — VS Code Extension
-# A lightweight VS Code extension that helps developers stay focused while navigating code.
+# Focus Mode for VS Code
 
-- What it does
-- Focus Mode gives you 4 keyboard-driven commands to cut through noise and stay in the zone while reading large codebases.
+A VS Code extension for folding surrounding functions, highlighting selected-word usages, and navigating between functions.
 
-# Working
+## Features
 
-- 1.Jump Between function(Alt-arrowUp/arrowDown)
-- 2.Highlight usages(Alt+H)
-- Click on any variable name
-- Press Alt+H-every occurrence highlights in yellow
-- 3.Fold all except current(Alt+F)
-- place cursor inside one function
-- Press Alt+F :all other functions collapse
-- use Ctrl+K Ctrl+J:to unfold everything again
+- Fold other functions around the current one.
+- Highlight usages and jump to the next or previous function.
 
-# AI Decleration
+## Technology
 
--Used claude for suggestions and some code.used it for writing readme also for doubt solving
+TypeScript and the VS Code Extension API.
+
+## Setup and usage
+
+Open the repository in VS Code and run `npm install`. Then run `npm run compile`. Start an Extension Development Host with `code --extensionDevelopmentPath=.` from the project directory.
+
+In the Extension Development Host, open a source file and search the Command Palette for “Focus Mode”.
